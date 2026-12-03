@@ -3,14 +3,15 @@ import ArchitectureVisual from './ArchitectureVisual'
 
 export default function Hero() {
     return (
-        <section id="hero" className="py-10 sm:py-16 lg:py-20">
+        <section id="hero" className="relative isolate py-10 sm:py-16 lg:py-20">
+            <div aria-hidden="true" className="absolute -left-8 top-10 -z-10 h-56 w-56 rounded-full bg-blue-300/20 blur-3xl dark:bg-blue-500/10" />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
 
                 <div className="lg:col-span-7 flex flex-col items-start">
                     <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-900/80 text-blue-700 dark:text-blue-300 font-mono text-[11px] uppercase tracking-wider mb-5 max-w-full">
                         <span className="w-1.5 h-1.5 rounded-full bg-blue-600 dark:bg-blue-400 shrink-0"></span>
                         <span className="truncate">
-                            <span className="hidden sm:inline">BUILD &bull; LEARN &bull; GROW &bull; </span>NEW OPPORTUNITIES
+                            <span className="hidden sm:inline">FULL-STACK DEVELOPER &bull; </span>OPEN TO OPPORTUNITIES
                         </span>
                     </div>
 
@@ -18,8 +19,8 @@ export default function Hero() {
                         FULL-STACK DEVELOPER / REACT / NODE.JS
                     </div>
 
-                    <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none mb-4">
-                        Rohan Kohalli<span className="text-blue-600 dark:text-blue-500">.</span>
+                    <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none mb-4">
+                        Rohan <span className="bg-linear-to-r from-blue-600 via-blue-500 to-cyan-500 bg-clip-text text-transparent">Kohalli</span><span className="text-blue-600 dark:text-blue-400">.</span>
                     </h1>
 
                     <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mb-6">

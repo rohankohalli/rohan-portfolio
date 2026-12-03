@@ -17,7 +17,7 @@ export default function Projects() {
                 {projects.map((project) => (
                     <div
                         key={project.id}
-                        className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 shadow-2xs hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-md transition-all flex flex-col justify-between overflow-hidden"
+                        className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 shadow-2xs hover:-translate-y-1 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-lg hover:shadow-blue-950/5 dark:hover:shadow-black/20 transition-all duration-200 flex flex-col justify-between overflow-hidden"
                     >
                         <div>
                             <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 dark:border-slate-800/80 bg-slate-50/50 dark:bg-slate-950/40 font-mono text-[11px]">
