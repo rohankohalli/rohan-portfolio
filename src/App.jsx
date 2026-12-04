@@ -8,7 +8,7 @@ import Footer from "./components/Footer"
 
 export default function App() {
     return (
-        <div className="portfolio-shell min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
+        <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
             <Navbar />
             <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <Hero />

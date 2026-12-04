@@ -29,11 +29,11 @@ export default function Experience() {
             className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80 overflow-hidden"
         >
             <div className="mb-12 sm:mb-16">
-                <div className="font-mono text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-2">
-                    03 / EXPERIENCE
+                <div className="text-sm font-medium text-blue-600 dark:text-blue-400 mb-2">
+                    The path so far
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Career Milestones & Track Record
+                    Experience
                 </h2>
                 <p className="mt-2 text-sm sm:text-base text-slate-500 dark:text-slate-400 max-w-2xl">
                     From academic engineering foundations to production-level full-stack development and APIs.

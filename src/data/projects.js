@@ -39,7 +39,7 @@ export const projects = [
         id: '04',
         title: 'Portfolio Website',
         subtitle: 'Personal Portfolio & Systems Showcase',
-        description: 'Built to simplify how campus or community events are hosted and attended. Separates permissions so hosts can manage their venues while attendees browse and RSVP without permission conflicts or booking friction.',
+        description: 'A responsive portfolio for sharing my projects, experience, and technical interests, with a direct way to get in touch.',
         status: 'LIVE',
         tags: ['React 19', 'Tailwind CSS v4', 'Vite', 'Vercel'],
         githubUrl: 'https://github.com/rohankohalli/rohan-portfolio',

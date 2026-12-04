@@ -4,20 +4,15 @@ export default function ArchitectureVisual() {
     return (
         <div className="w-full max-w-xl mx-auto rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-xl shadow-slate-200/50 dark:shadow-none overflow-hidden transition-all duration-300">
 
-            {/* Window Header */}
-            <div className="flex items-center justify-between px-3.5 sm:px-4 py-2.5 sm:py-3 border-b border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/80">
-                <div className="flex items-center gap-1.5 sm:gap-2">
-                    <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-rose-400"></span>
-                    <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-amber-400"></span>
-                    <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-emerald-400"></span>
-                </div>
-                <div className="font-mono text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 tracking-tight">
-                    ~system-architecture.ts <span className="opacity-40">|</span> v1.0
+            {/* Diagram title */}
+            <div className="flex items-center px-4 sm:px-5 py-3 border-b border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/80">
+                <div className="text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">
+                    How a web app fits together
                 </div>
             </div>
 
             {/* Architecture Canvas */}
-            <div className="p-3.5 sm:p-6 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] bg-size-[14px_14px]">
+            <div className="p-3.5 sm:p-6 bg-slate-50/70 dark:bg-slate-950/50">
 
                 {/* Horizontal Primary Pipeline with Animated Connectors */}
                 <div className="flex items-center justify-between gap-1 sm:gap-2 relative">
@@ -109,19 +104,9 @@ export default function ArchitectureVisual() {
 
             </div>
 
-            {/* Terminal Status Footer */}
-            <div className="flex items-center justify-between px-3.5 sm:px-4 py-2 sm:py-2.5 border-t border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/80 font-mono text-[10px] sm:text-[11px]">
-                <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
-                    <span className="text-emerald-500 font-bold">&gt;</span>
-                    <span>npm run dev<span className="hidden sm:inline"> --portfolio</span></span>
-                </div>
-                <div className="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold tracking-wider text-[9px] sm:text-[10px] uppercase">
-                    <span className="relative flex h-1.5 w-1.5 sm:h-2 sm:w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-1.5 w-1.5 sm:h-2 sm:w-2 bg-emerald-500"></span>
-                    </span>
-                    <span>LISTENING : 3000</span>
-                </div>
+            {/* Main technologies */}
+            <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-t border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/80 text-xs text-slate-500 dark:text-slate-400">
+                <span>React</span><span aria-hidden="true">→</span><span>Node.js</span><span aria-hidden="true">→</span><span>MySQL</span>
             </div>
 
         </div>

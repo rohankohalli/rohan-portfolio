@@ -7,7 +7,7 @@ export const experiences = [
         period: '2019 — 2024',
         isCurrent: false,
         side: 'left',
-        tag: '01 // ACADEMIC FOUNDATION',
+        tag: 'EDUCATION',
         type: 'education',
         badge: 'Graduated',
         description:
@@ -23,7 +23,7 @@ export const experiences = [
         period: 'Dec 2024 — Feb 2025',
         isCurrent: false,
         side: 'right',
-        tag: '02 // INTERNSHIP MILESTONE',
+        tag: 'INTERNSHIP',
         type: 'work',
         badge: 'Completed',
         description:
@@ -39,7 +39,7 @@ export const experiences = [
         period: 'Jun 2025 — Present',
         isCurrent: true,
         side: 'left',
-        tag: '03 // CURRENT ROLE',
+        tag: 'CURRENT ROLE',
         type: 'work',
         badge: 'Present',
         description:

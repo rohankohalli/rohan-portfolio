@@ -126,11 +126,11 @@ export default function Contact() {
         <section id="contact" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             {/* Section Tag & Heading */}
             <div className="mb-10 sm:mb-12">
-                <div className="font-mono text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-2">
-                    04 / CONTACT
+                <div className="text-sm font-medium text-blue-600 dark:text-blue-400 mb-2">
+                    Have a project in mind?
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Initiate Transmission
+                    Let’s talk
                 </h2>
             </div>
 
@@ -192,7 +192,7 @@ export default function Contact() {
                                     <CheckCircle2 className="w-6 h-6" />
                                 </div>
                                 <span className="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">
-                                    TRANSMISSION LOGGED // SUCCESS
+                                    MESSAGE SENT
                                 </span>
                                 <h3 className="text-xl font-bold text-slate-900 dark:text-white">
                                     Message Sent Successfully!

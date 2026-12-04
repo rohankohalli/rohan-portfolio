@@ -14,19 +14,6 @@ html {
     scroll-behavior: smooth;
 }
 
-.portfolio-shell {
-    background-image:
-        radial-gradient(ellipse at 12% 4%, rgb(59 130 246 / 0.07), transparent 32rem),
-        radial-gradient(ellipse at 88% 15%, rgb(14 165 233 / 0.045), transparent 28rem);
-    background-attachment: fixed;
-}
-
-.dark .portfolio-shell {
-    background-image:
-        radial-gradient(ellipse at 12% 4%, rgb(37 99 235 / 0.12), transparent 32rem),
-        radial-gradient(ellipse at 88% 15%, rgb(8 145 178 / 0.07), transparent 28rem);
-}
-
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

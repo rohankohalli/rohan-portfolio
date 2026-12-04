@@ -1,15 +1,16 @@
 import { ExternalLink, Play, Lock } from 'lucide-react';
 import { projects } from '../data/projects';
+import ProjectPreview from './ProjectPreview';
 
 export default function Projects() {
     return (
         <section id="projects" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             <div className="mb-10">
-                <div className="font-mono text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-2">
-                    02 / PROJECTS
+                <div className="text-sm font-medium text-blue-600 dark:text-blue-400 mb-2">
+                    Selected work
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Full-Stack Deployments & Systems
+                    Things I’ve built
                 </h2>
             </div>
 
@@ -17,12 +18,11 @@ export default function Projects() {
                 {projects.map((project) => (
                     <div
                         key={project.id}
-                        className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 shadow-2xs hover:-translate-y-1 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-lg hover:shadow-blue-950/5 dark:hover:shadow-black/20 transition-all duration-200 flex flex-col justify-between overflow-hidden"
+                        className={`rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xs hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-md transition-shadow duration-200 flex flex-col overflow-hidden ${project.previewType === 'job-tracker' ? 'md:col-span-2' : ''}`}
                     >
-                        <div>
-                            <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 dark:border-slate-800/80 bg-slate-50/50 dark:bg-slate-950/40 font-mono text-[11px]">
-                                <span className="text-slate-400 dark:text-slate-500 font-semibold tracking-wider">
-                                    // {project.id} {project.title.toUpperCase()}
+                            <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs">
+                                <span className="text-slate-500 dark:text-slate-400 font-medium">
+                                    {project.title}
                                 </span>
 
                                 {project.status === 'LIVE' ? (
@@ -43,25 +43,19 @@ export default function Projects() {
                                 )}
                             </div>
 
-                            <div className="h-44 sm:h-48 bg-slate-100 dark:bg-slate-950/80 border-b border-slate-100 dark:border-slate-800 flex items-center justify-center p-6 relative overflow-hidden">
-                                <div className="w-full h-full rounded-xl border border-dashed border-slate-300 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 flex flex-col items-center justify-center text-center p-4">
-                                    <span className="font-mono text-xs font-bold text-slate-700 dark:text-slate-300">
-                                        {project.title}
-                                    </span>
-                                    <span className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
-                                        {project.subtitle}
-                                    </span>
-                                </div>
+                        <div className={`flex flex-col md:flex-row ${project.previewType === 'job-tracker' ? 'md:flex-1' : ''}`}>
+                            <div className={`h-48 sm:h-56 border-b border-slate-100 dark:border-slate-800 overflow-hidden ${project.previewType === 'job-tracker' ? 'md:h-auto md:min-h-72 md:w-1/2 md:border-b-0 md:border-r' : ''}`}>
+                                <ProjectPreview type={project.previewType} title={project.title} />
                             </div>
 
-                            <div className="p-5 sm:p-6">
-                                <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-1">
+                            <div className={`p-5 sm:p-6 ${project.previewType === 'job-tracker' ? 'md:flex md:w-1/2 md:flex-col md:justify-center md:p-8' : ''}`}>
+                                <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-1">
                                     {project.title}
                                 </h3>
                                 <div className="text-xs font-medium text-blue-600 dark:text-blue-400 mb-3">
                                     {project.subtitle}
                                 </div>
-                                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+                                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
                                     {project.description}
                                 </p>
 

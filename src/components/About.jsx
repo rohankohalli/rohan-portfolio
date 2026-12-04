@@ -92,11 +92,11 @@ function ProfileSpecimenCard() {
             {/* Top Specimen Header */}
             <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800 font-mono text-[10px] uppercase">
                 <span className="text-slate-400 dark:text-slate-500 font-semibold tracking-wider">
-                    [ FIG_01 // PHOTO_REG ]
+                    ABOUT ME
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-bold border border-blue-200/60 dark:border-blue-800/60">
                     <span className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse"></span>
-                    VERIFIED
+                    PUNE, INDIA
                 </span>
             </div>
 
@@ -123,7 +123,7 @@ function ProfileSpecimenCard() {
                             </span>
                         </div>
                         <span className="font-mono text-[9px] px-2 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 text-slate-500 dark:text-slate-400 uppercase">
-                            SPECIMEN // ENG_RHK
+                            FULL-STACK DEVELOPER
                         </span>
                     </div>
                 )}
@@ -135,7 +135,7 @@ function ProfileSpecimenCard() {
                     PUNE // INDIA
                 </span>
                 <span className="text-blue-600 dark:text-blue-400 font-semibold">
-                    SYS_ACTIVE
+                    OPEN TO WORK
                 </span>
             </div>
         </div>
@@ -147,11 +147,11 @@ export default function About() {
         <section id="about" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
             {/* Header */}
             <div className="mb-8 sm:mb-10">
-                <div className="font-mono text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-2">
-                    01 / ABOUT
+                <div className="text-sm font-medium text-blue-600 dark:text-blue-400 mb-2">
+                    A little about me
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Engineering Focus & Core Architecture
+                    What I work with
                 </h2>
             </div>
 
