@@ -138,7 +138,7 @@ export default function Contact() {
                 {/* Left Column: Direct Outreach & Channels */}
                 <div className="lg:col-span-5 space-y-6">
                     <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-                        Looking for a full-time opportunity as a Full Stack Developer or React/Node.js Developer. If you think I'd be a good fit for your team or just want to say hi, feel free to reach out!
+                        I'm looking for a full-time opportunity as a Full Stack Developer or React/Node.js Developer. Have a role in mind, or just want to say hi? Get in touch.
                     </p>
 
                     {/* Contact Channels List */}
