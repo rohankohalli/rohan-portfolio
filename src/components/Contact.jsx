@@ -130,7 +130,7 @@ export default function Contact() {
                     Have a project in mind?
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Let’s talk
+                    Let's talk
                 </h2>
             </div>
 
@@ -198,7 +198,7 @@ export default function Contact() {
                                     Message Sent Successfully!
                                 </h3>
                                 <p className="text-sm text-slate-600 dark:text-slate-300 max-w-md">
-                                    Thank you for reaching out. I’ve received your message and will review it and follow up as soon as possible.
+                                    Thank you for reaching out. I've received your message and will review it and follow up as soon as possible.
                                 </p>
                                 <button
                                     type="button"

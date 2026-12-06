@@ -10,7 +10,7 @@ export default function Projects() {
                     Selected work
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                    Things I’ve built
+                    Things I've built
                 </h2>
             </div>
 
@@ -20,28 +20,28 @@ export default function Projects() {
                         key={project.id}
                         className={`rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xs hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-md transition-shadow duration-200 flex flex-col overflow-hidden ${project.previewType === 'job-tracker' ? 'md:col-span-2' : ''}`}
                     >
-                            <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs">
-                                <span className="text-slate-500 dark:text-slate-400 font-medium">
-                                    {project.title}
-                                </span>
+                        <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs">
+                            <span className="text-slate-500 dark:text-slate-400 font-medium">
+                                {project.title}
+                            </span>
 
-                                {project.status === 'LIVE' ? (
-                                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200/70 dark:border-emerald-800/80">
-                                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                                        LIVE
-                                    </span>
-                                ) : project.status === 'IN DEVELOPMENT' ? (
-                                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 border border-amber-200/70 dark:border-amber-800/80">
-                                        <span className="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-                                        IN DEVELOPMENT
-                                    </span>
-                                ) : (
-                                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 border border-blue-200/70 dark:border-blue-800/80">
-                                        <span className="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
-                                        COMPLETED
-                                    </span>
-                                )}
-                            </div>
+                            {project.status === 'LIVE' ? (
+                                <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200/70 dark:border-emerald-800/80">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    LIVE
+                                </span>
+                            ) : project.status === 'IN DEVELOPMENT' ? (
+                                <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 border border-amber-200/70 dark:border-amber-800/80">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                                    IN DEVELOPMENT
+                                </span>
+                            ) : (
+                                <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-400 border border-blue-200/70 dark:border-blue-800/80">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                                    COMPLETED
+                                </span>
+                            )}
+                        </div>
 
                         <div className={`flex flex-col md:flex-row ${project.previewType === 'job-tracker' ? 'md:flex-1' : ''}`}>
                             <div className={`h-48 sm:h-56 border-b border-slate-100 dark:border-slate-800 overflow-hidden ${project.previewType === 'job-tracker' ? 'md:h-auto md:min-h-72 md:w-1/2 md:border-b-0 md:border-r' : ''}`}>
